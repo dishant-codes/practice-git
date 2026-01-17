@@ -1,3 +1,3 @@
 # practice-git
 
-This is Demo on Github Management
+This is Demo on Git System
